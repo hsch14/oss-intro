@@ -1,0 +1,7 @@
+I'm currently following a Git tutorial.
+I'm gradually getting the hang of Git
+This text was added originally while in the featue branch
+This text was added by test
+Added a line to my_record.txt by main
+Added a line by test_three
+New feature made by feature branch
